@@ -21,7 +21,7 @@ function Game() {
   const partialStateUpdate = (obj: Partial<typeof state>) => setState({ ...state, ...obj });
 
   const handleClick = (i: number) => {
-    const history = state.history;
+    const history = state.history.slice(0, state.stepNumber + 1);
     const current = history[history.length - 1];
     const squares = current.squares.slice();
     if (calculateWinner(squares) || squares[i]) {
