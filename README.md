@@ -1,10 +1,25 @@
 # tutorial-react2
 
-Reactの練習。[チュートリアル](https://ja.reactjs.org/tutorial/tutorial.html)を
+React の練習。
+[チュートリアル](https://ja.reactjs.org/tutorial/tutorial.html)
+(更新版: [チュートリアル:三目並べ – React](https://ja.react.dev/learn/tutorial-tic-tac-toe))
+を
 
-- Viteで
-- TypeScriptで
+- Vite で (Vite+に更新)
+- TypeScript で
 - 最初から関数コンポーネントで
-- Hooksで
+- Hooks で
 
 やってみたもの。
+
+## 実行
+
+```sh
+vp i
+vp dev
+vp build && vp preview
+```
+
+## TODO
+
+- [ ] E2E テスト
